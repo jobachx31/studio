@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "testimonial-1",
+      "description": "A smiling student",
+      "imageUrl": "https://images.unsplash.com/photo-1631128869897-68e78bf4fb7e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzbWlsaW5nJTIwc3R1ZGVudHxlbnwwfHx8fDE3NjI4NTExODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling student"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "A creative entrepreneur",
+      "imageUrl": "https://images.unsplash.com/photo-1569360582588-82bf8869320d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjcmVhdGl2ZSUyMGVudHJlcHJlbmV1cnxlbnwwfHx8fDE3NjI4MjU3MzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative entrepreneur"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "A focused developer",
+      "imageUrl": "https://images.unsplash.com/photo-1565843714144-d5a3292ae82d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmb2N1c2VkJTIwZGV2ZWxvcGVyfGVufDB8fHx8MTc2Mjg2MTAxMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "focused developer"
+    },
+    {
+      "id": "for-creators-image",
+      "description": "People collaborating in a modern office",
+      "imageUrl": "https://images.unsplash.com/photo-1762558978905-850515fc6b3d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZW9wbGUlMjBjb2xsYWJvcmF0aW5nfGVufDB8fHx8MTc2MjgwNjMyN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "people collaborating"
+    }
+  ]
 }
